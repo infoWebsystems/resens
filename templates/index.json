@@ -66,6 +66,7 @@
         },
         "image_fYHLgh": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "title": "",
             "text": "",
