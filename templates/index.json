@@ -84,8 +84,8 @@
             "image_overlay": "#262428",
             "image_overlay_opacity": 0,
             "caption-text": "#242424",
-            "button-text": "#ffffff",
-            "button-background": "#242424",
+            "button-text": "#000000",
+            "button-background": "#6C6C6C",
             "hover-button-background": "#9f9f9f"
           }
         },
