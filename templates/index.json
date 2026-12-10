@@ -66,7 +66,6 @@
         },
         "image_fYHLgh": {
           "type": "image",
-          "disabled": true,
           "settings": {
             "title": "",
             "text": "",
@@ -83,7 +82,7 @@
             "mobile-caption-body-text-size": 16,
             "mobile_text_position": "center_left",
             "image_overlay": "#262428",
-            "image_overlay_opacity": 20,
+            "image_overlay_opacity": 0,
             "caption-text": "#242424",
             "button-text": "#ffffff",
             "button-background": "#242424",
