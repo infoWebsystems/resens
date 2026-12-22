@@ -84,8 +84,8 @@
             "image_overlay": "#262428",
             "image_overlay_opacity": 0,
             "caption-text": "#242424",
-            "button-text": "#FFFFFF",
-            "button-background": "#6C6C6C",
+            "button-text": "#ffffff",
+            "button-background": "#6c6c6c",
             "hover-button-background": "#9f9f9f"
           }
         },
@@ -148,7 +148,7 @@
           "type": "featured_collection",
           "settings": {
             "collection": "private-sale",
-            "collection_img": "shopify://shop_images/Outlet_B2C_web_eng.jpg",
+            "collection_img": "shopify://shop_images/outlet_4.jpg",
             "subheading": "",
             "overlay-btn-text": "Shop now",
             "show-gradient-overlay": false,
