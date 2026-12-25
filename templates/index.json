@@ -109,8 +109,8 @@
         "template--16567602479262__b4aa8931-1a4b-45b0-be73-a34e8c206af7-featured_collection-1": {
           "type": "featured_collection",
           "settings": {
-            "collection": "christmas-gift-sets",
-            "collection_img": "shopify://shop_images/20261210_GIFT_SETS.jpg",
+            "collection": "new",
+            "collection_img": "shopify://shop_images/news_9150bce6-ff36-40e2-a75d-be41401dfba2.png",
             "subheading": "",
             "overlay-btn-text": "Shop now",
             "show-gradient-overlay": false,
